@@ -4,7 +4,7 @@
 
 Desenvolvo interfaces web modernas e produtos digitais com foco em usabilidade, acessibilidade, desempenho e clareza.
 
-Gosto de transformar ideias em soluções funcionais — desde interfaces bem pensadas até ferramentas para programadores que resolvem problemas concretos.
+Gosto de transformar ideias em soluções funcionais — desde interfaces bem pensadas até ferramentas que resolvem problemas concretos.
 
 Atualmente, estou a aprofundar os meus conhecimentos de backend e a evoluir através de projetos práticos.
 
@@ -12,56 +12,66 @@ Atualmente, estou a aprofundar os meus conhecimentos de backend e a evoluir atra
 
 ## Projetos em destaque
 
-Uma seleção de projetos que representam o meu trabalho e aquilo que gosto de construir.
+Uma seleção dos projetos públicos que melhor representam o meu trabalho atual.
+
+### [Study Workspace](https://github.com/Hugo-JC/Study-Workspace)
+**Ambiente pessoal de aprendizagem e gestão do conhecimento.**
+
+Uma plataforma para organizar o estudo com cadernos estruturados, uma biblioteca de fontes, revisão ativa e apoio contextual de inteligência artificial.
+
+- Cadernos e fontes organizados.
+- Estudo ativo com o algoritmo FSRS.
+- Assistente de IA com contexto dos materiais.
+
+`TypeScript` `React` `Inteligência Artificial`
+
+### [Kard](https://github.com/Hugo-JC/Kard)
+**Plataforma de produtividade, tarefas e gestão de projetos.**
+
+Um painel minimalista pensado para organizar tarefas e projetos em equipa, com uma interface limpa em estilo *bento grid*.
+
+- Gestão de tarefas, projetos e áreas de trabalho.
+- Integração com Supabase, Google Calendar e Google Drive.
+- Controlo de acessos com isolamento multi-tenant e políticas RLS.
+- Migração de dados e armazenamento para PostgreSQL e Storage privado.
+
+`Next.js` `React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind CSS`
+
+### [Musify](https://github.com/Hugo-JC/Musify.)
+**Aplicação full-stack construída sobre TanStack Start.**
+
+Uma experiência construída com React 19 e JavaScript, preparada para renderização no servidor e publicação em infraestrutura moderna.
+
+- Rotas baseadas em ficheiros.
+- Server functions e endpoints integrados.
+- Estrutura preparada para autenticação e funcionalidades com IA.
+- [Ver aplicação](https://musify-app-topaz.vercel.app)
+
+`React` `JavaScript` `TanStack Start` `Base44` `Cloudflare`
 
 ### [Integra](https://github.com/Hugo-JC/Integra)
-**Motor modular de direção e validação de design.**
+**Skills e ferramentas para orientar agentes de codificação na criação de interfaces.**
 
-Transforma briefings e contexto de produto em orientações de design estruturadas e verificáveis, que podem ser utilizadas por programadores e agentes de IA.
+Ajuda a preservar a identidade do produto, melhorar a acessibilidade e identificar problemas de design gerados por inteligência artificial antes da disponibilização.
 
-- Geração determinística de direções de design.
-- Validação estruturada e contratos JSON.
-- Ferramentas CLI e contratos de integração para agentes.
+- Orientação estruturada de design.
+- Validação de interfaces e requisitos de acessibilidade.
+- Integração através de ferramentas CLI e contratos JSON.
 
 `TypeScript` `Node.js` `JSON Schema`
-
-### [REAISS](https://github.com/Hugo-JC/REAISS)
-**Ferramenta de vídeo para animações controladas pelo scroll.**
-
-Uma ferramenta CLI local que converte vídeos em sequências de imagens para experiências web com animações ligadas ao scroll.
-
-- Geração de sequências para desktop e mobile.
-- Pré-visualização interativa offline.
-- Processamento de vídeo com FFmpeg.
-
-`Python` `FFmpeg` `JavaScript`
 
 ### [ONDJO](https://github.com/Hugo-JC/ondjo)
 **Protótipo de marketplace imobiliário para Angola.**
 
-Uma experiência responsiva de descoberta de imóveis, pensada para tornar a pesquisa e exploração de propriedades mais simples.
+Uma experiência responsiva de descoberta de imóveis, com pesquisa moderna, filtros, galerias e páginas de detalhe.
 
-- Pesquisa de imóveis com filtros.
-- Listagens e páginas de detalhes.
-- Interface responsiva e atenção à acessibilidade.
+- Pesquisa de imóveis e filtros avançados.
+- Interface responsiva para diferentes dispositivos.
+- Atenção à organização visual e acessibilidade.
 
-`React` `TypeScript` `Tailwind CSS` `Framer Motion`
+`React` `TypeScript` `Tailwind CSS`
 
 <sub>Protótipo frontend; utiliza dados de demonstração.</sub>
-
-### [Nulled Flow](https://github.com/Hugo-JC/nulled-flow)
-**Dashboard minimalista de produtividade.**
-
-Uma aplicação que reúne gestão de tarefas, sessões Pomodoro e indicadores diários de foco.
-
-`React` `JavaScript` `Tailwind CSS` `Vite`
-
-### [Calculator](https://github.com/Hugo-JC/calculator)
-**Experiência de calculadora inspirada no iOS.**
-
-Um projeto de interface interativa com foco na organização de componentes, gestão de estado e interações fluidas.
-
-`React` `TypeScript` `Zustand` `Framer Motion`
 
 ---
 
@@ -72,14 +82,18 @@ Um projeto de interface interativa com foco na organização de componentes, ges
 - React · TypeScript
 - Tailwind CSS · Framer Motion
 
+**Backend e dados**
+- Node.js
+- Supabase · PostgreSQL
+- APIs REST
+
 **Ferramentas**
-- Git · GitHub
-- Vite · Node.js
+- Git · GitHub · GitHub Actions
+- Vite · Next.js · TanStack
 - VS Code
 
 **A aprofundar**
 - PHP
-- NodeJS
 - Desenvolvimento backend
 - Arquitetura de software
 
